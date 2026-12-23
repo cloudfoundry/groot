@@ -3,10 +3,10 @@ module code.cloudfoundry.org/groot
 go 1.26.7
 
 require (
-	code.cloudfoundry.org/lager/v3 v3.99.0
+	code.cloudfoundry.org/lager/v3 v3.100.0
 	github.com/containers/image/v5 v5.36.2
-	github.com/onsi/ginkgo/v2 v2.38.0
-	github.com/onsi/gomega v1.45.1
+	github.com/onsi/ginkgo/v2 v2.40.1
+	github.com/onsi/gomega v1.47.3
 	github.com/opencontainers/go-digest v1.0.0
 	github.com/opencontainers/image-spec v1.1.1
 	github.com/opencontainers/runtime-spec v1.3.0
